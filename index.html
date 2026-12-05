@@ -28,7 +28,8 @@ part of onboarding.</p>
 <h2>Information we collect</h2>
 <ul>
   <li><strong>Name and phone number.</strong> Your phone number is your login identifier. We never store
-    passwords for employee accounts.</li>
+    employee passwords themselves. The only record on Blu Cru systems is a one-way hash of
+    your password, used to verify it when you log in.</li>
   <li><strong>Organization and role.</strong> Which company you work for, your role (crew member or
     foreman), and your reporting supervisor.</li>
   <li><strong>Location, only at check-in and check-out.</strong> When you clock in or out of a job site,
@@ -42,7 +43,7 @@ part of onboarding.</p>
 </ul>
 
 <h2>SMS login codes</h2>
-<p>To log in, you request a one-time passcode sent via SMS to your phone number. We do not store the code
+<p>If SMS login is active, you may request a one-time passcode sent via SMS to your phone number to log in. We do not store the code
 itself once it has been used or has expired &mdash; only a one-way hash used to verify it. Standard message
 and data rates from your carrier may apply.</p>
 
